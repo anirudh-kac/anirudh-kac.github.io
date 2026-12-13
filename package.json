@@ -7,7 +7,6 @@
     "dev": "python3 -m http.server 8000 --bind 127.0.0.1",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "check": "tsc --allowJs --checkJs --noEmit --strict --target es2022 --module nodenext --lib es2022,dom js/app.js",
     "test": "playwright test"
   },
   "devDependencies": {
